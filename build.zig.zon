@@ -1,0 +1,22 @@
+.{
+    .name = .screenlight,
+
+    .version = "0.0.0",
+
+    .fingerprint = 0x3681d9634bd94420,
+
+    .minimum_zig_version = "0.16.0",
+
+    .dependencies = .{
+        .dvui = .{
+            .url = "git+https://github.com/david-vanderson/dvui?ref=main#8fb17e6136be8896215563a9e130bcadf6ad1d6a",
+            .hash = "dvui-0.5.0-dev-AQFJmUp5-QABT-hrKeMKvt6EcKSQLdsSVT9EFyHLHnLY",
+        },
+    },
+
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
